@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "log-anomaly-hunter"
+version = "0.1.0"
+description = "Rule-based log anomaly detection for defenders (SSH auth logs and web access logs)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+dependencies = []
+
+[project.scripts]
+loghunter = "loghunter.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
